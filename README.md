@@ -50,3 +50,7 @@ Côté client, pour ouvrir les contrats depuis une application de téléphone : 
 Console du serveur : `forensics_selftest`.
 
 Toutes les images et icônes ont été dessinées pour cette ressource. Aucun fichier externe.
+
+## Licence
+
+MIT, voir `LICENSE`. Vous pouvez utiliser, modifier et redistribuer ce script en gardant la mention de l'auteur.
